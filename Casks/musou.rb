@@ -1,6 +1,6 @@
 cask "musou" do
-  version "1.2.1"
-  sha256 "832efb64f24e0ac80e1c5a11ddb34e0b87fc8a7bf4e67943cc84170720ea25f5"
+  version "1.4.2"
+  sha256 "cbd50138816fe246f216b093f9a68ad1ab31c0532fdb136c27ba667fad4970f6"
 
   url "https://musouapp.com/Musou-#{version}.dmg"
   name "Musou"
@@ -29,10 +29,4 @@ cask "musou" do
     "~/Library/Preferences/com.ilveri.oledsaver.plist",
     "~/Library/Preferences/local.oledsaver.plist",
   ]
-
-  caveats <<~EOS
-    Musou #{version} is currently locally signed under Ilveri LLC while Apple
-    organization notarization clears. For first-launch setup steps and SHA-256
-    verification, see https://musouapp.com/install.html
-  EOS
 end
