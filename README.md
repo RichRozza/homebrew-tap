@@ -1,6 +1,9 @@
 # Homebrew Tap for Musou
 
-Official Homebrew tap for [Musou for Mac](https://musouapp.com) (`4.0 MB` native Swift and 120 Hz Metal window focus, video isolation, and pure `#000000` display blackout app for Apple silicon Macs).
+Official Homebrew tap for [Musou for Mac](https://musouapp.com) (`2.6 MB` Apple-notarized native Swift and Metal window focus, video isolation, and pure `#000000` display blackout app for Apple silicon Macs).
+
+- **Releases, Bug Reports & Feature Requests:** [RichRozza/musou](https://github.com/RichRozza/musou)
+- **Visual Walkthrough:** [musouapp.com/press](https://musouapp.com/press)
 
 ## Install
 
@@ -11,7 +14,7 @@ brew install --cask musou
 
 This installs both:
 - `/Applications/Musou.app`
-- `oledctl` CLI symlinked into your Homebrew `PATH` (`oledctl status`, `oledctl news "Build finished"`, `oledctl claude`, etc.)
+- `oledctl` CLI symlinked into your Homebrew `PATH`
 
 ## Update & Uninstall
 
@@ -22,8 +25,8 @@ brew upgrade --cask musou
 brew uninstall --cask --zap musou
 ```
 
-## Requirements & Signing Note
+## Requirements
 
-- **System:** macOS 14.2 (Sonoma) or later on Apple silicon (`M1` or later).
-- **Pricing:** 7-day full free trial (no account or card), then `$0` free forever on 1 screen, with one-time licenses (zero subscriptions) at https://musouapp.com.
-- **Local Signing Notice:** Musou `1.2.0` is currently locally signed under **Ilveri LLC** while Apple organization notarization clears. First-launch steps and SHA-256 verification live at https://musouapp.com/install.
+- **System:** `macOS 14.2` (Sonoma) or later on Apple silicon (`M1` or later).
+- **Signing:** Signed and Apple-notarized (`Musou 1.4.2`, zero Gatekeeper workarounds). SHA-256 verification lives at [musouapp.com/install](https://musouapp.com/install).
+- **Pricing:** Free Forever on 1 screen (`$0`) + 7-day full multi-screen trial (no account or card), with one-time lifetime licenses (zero subscriptions) at [musouapp.com](https://musouapp.com).
