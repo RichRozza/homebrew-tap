@@ -1,6 +1,6 @@
 cask "musou" do
   version "1.4.3"
-  sha256 "43aab500348442d261c38f3460ceb2f6460fef0c0f7be447c6e83043bc39c7ff"
+  sha256 "1b00349d7998272d14ec77554c898dc4a6af90984410c051c53857f8f7ce0f9c"
 
   url "https://musouapp.com/Musou-#{version}.dmg"
   name "Musou"
